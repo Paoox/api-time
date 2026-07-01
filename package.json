@@ -1,0 +1,7 @@
+{
+    "name": "uvm-time-api",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Endpoint serverless que regresa la hora actual de CDMX para el bot UVM",
+    "scripts": {}
+  }
